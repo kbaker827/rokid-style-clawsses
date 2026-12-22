@@ -1,5 +1,7 @@
 # Rokid Style Clawsses
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 Audio-first OpenClaw and ElevenLabs assistant for Rokid AI Glasses Style.
 
 This Android/Kotlin port adapts the original Clawsses iOS companion into a standalone Style app. It connects to an OpenClaw gateway over WebSocket, captures voice commands, forwards them to the active session, and plays responses through ElevenLabs TTS.
